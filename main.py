@@ -9,9 +9,10 @@ JOKE = (
 
 
 def main() -> None:
+    # The gate counts characters, so write the joke exactly, no newline.
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as fh:
-        fh.write(JOKE)
+        fh.write(JOKE.strip())
 
 
 if __name__ == "__main__":
